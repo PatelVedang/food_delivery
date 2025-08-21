@@ -1,0 +1,103 @@
+
+@media(max-width:2000px)
+{
+    .foodImage img
+{
+    width: 100%;
+    height: auto;
+    border-radius: 20px;
+}
+
+.foodCard
+{
+    border-radius: 20px;
+    box-shadow: 1px 1px 6px 0px rgb(95, 95, 95);
+    padding: 0px;
+    margin-bottom: 30px;
+    padding: 10px;
+}
+
+.foodCard p{
+    padding: 7px;
+}
+
+.foodCard .foodName h2
+{
+    margin: 0px;
+    padding: 5px;
+}
+
+.count
+{
+    padding: 6px;
+}
+
+}
+
+@media(max-width:1300px)
+{
+    .foodImage img
+{
+    width: 100%;
+    height: auto;
+    border-radius: 20px;
+}
+
+.foodCard
+{
+    border-radius: 20px;
+    box-shadow: 1px 1px 6px 0px rgb(95, 95, 95);
+    padding: 0px;
+    margin-bottom: 20px;
+    padding: 7px;
+}
+
+.foodCard p{
+    padding: 8px;
+}
+
+.foodCard .foodDescription p
+{
+    font-size:15px;
+}
+
+.foodCard .foodName h2
+{
+    font-size: 20px;
+    padding: 3px;
+}
+}
+
+@media(max-width:900px)
+{
+    .foodImage img
+{
+    width: 100%;
+    height: auto;
+    border-radius: 20px;
+}
+
+.foodCard
+{
+    border-radius: 20px;
+    box-shadow: 1px 1px 6px 0px rgb(95, 95, 95);
+    padding: 0px;
+    margin-bottom: 20px;
+    padding: 7px;
+}
+
+.foodCard p{
+    padding: 3px;
+}
+
+.foodCard .foodDescription p
+{
+    font-size: 15px;
+}
+
+.foodCard .foodName h2
+{
+    font-size: 17px;
+    padding: 2px;
+}
+}

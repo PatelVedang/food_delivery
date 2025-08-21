@@ -1,0 +1,71 @@
+
+.containerr
+{
+    background: url('/header_img.png') no-repeat;
+    height: 70vh;
+    width: 100%;
+    margin-top: 30px;
+    border-radius: 30px;
+    position: relative;
+}
+
+
+
+.containerr .items
+{
+    position:absolute;
+    bottom: 30px;
+    left: 30px;
+    animation: fadeIn 3s;
+}
+
+.containerr .items p{
+    font-size: 18px;
+    margin: 15px;
+    color: aliceblue;
+}
+
+.view_more
+{
+    width: 130px;
+    padding: 8px;
+    border-radius: 15px;
+    border: none;
+    font-size: 16px;
+}
+
+.view_more:hover
+{
+    cursor: pointer;
+    background-color: gainsboro;
+}
+.containerr .items .orderline 
+{
+    font-size: 7.5vh;
+}
+
+@media (max-width:1200px)
+{
+    .containerr .items p
+    {
+        font-size: 15px;
+    }
+
+    .containerr .items .orderline
+    {
+        font-size: 6vh;;
+    }
+}
+
+@media (max-width:900px)
+{
+    .containerr .items p
+    {
+        font-size: 12px;
+    }
+
+    .containerr .items .orderline
+    {
+        font-size:4vh;
+    }
+}

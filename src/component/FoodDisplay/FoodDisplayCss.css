@@ -1,0 +1,61 @@
+
+@media (max-width:2100px)
+{
+    .food-display
+{
+    margin-top:40px;
+}
+
+.food_grid{
+    display: grid;
+    grid-template-columns: 22% 22% 22% 22%;
+    justify-content: space-between;   
+}
+
+.food-display h1
+{
+    font-size: 30px;
+}
+}
+
+
+
+@media (max-width:1300px)
+{
+    .food-display
+{
+    margin-top:40px;
+}
+
+.food_grid{
+    display: grid;
+    grid-template-columns: 30% 30% 30%;
+    justify-content: space-between;   
+}
+
+.food-display h1
+{
+    font-size: 24px;
+}
+}
+
+
+@media (max-width:900px)
+{
+    .food-display
+{
+    margin-top:40px;
+}
+
+.food_grid{
+    display: grid;
+    grid-template-columns: 45% 45%;
+    justify-content: space-between;   
+    gap: 40px;
+}
+
+.food-display h1
+{
+    font-size: 20px;
+}
+}

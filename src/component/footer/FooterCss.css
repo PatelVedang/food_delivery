@@ -1,0 +1,78 @@
+.footer {
+    display: flex;
+    justify-content: space-between;
+    background-color: #333;
+    color: #fff;
+    padding: 20px;
+    width: 100%;
+    margin-left: 0px;
+  }
+  
+  .footer-column {
+    flex: 1;
+    margin: 0 20px;
+  }
+  
+  .footer-brand {
+    color: #ff6347; /* Tomato color */
+  }
+  
+  .footer-column h2 {
+    margin-bottom: 10px;
+  }
+  
+  .footer-column ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .footer-column ul li {
+    margin-bottom: 5px;
+  }
+  
+  .footer-column ul li a {
+    color: #fff;
+    text-decoration: none;
+  }
+  
+  .footer-column ul li a:hover {
+    text-decoration: underline;
+  }
+  
+  .subscribe-button {
+    display: flex;
+    align-items: center;
+  }
+  
+  .subscribe-button button {
+    background-color: #ff6347; /* Tomato color */
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+  }
+  
+  .subscribe-button button:hover {
+    background-color: #e5533d;
+  }
+  
+
+  @media(max-width:2000px)
+  {
+    .footer-column p
+    {
+      font-size: 15px;
+    }
+  }
+
+  @media(max-width:1500px)
+  {
+    .footer-column p
+    {
+      font-size: 10px;
+    }
+    .footer-column h2
+    {
+      font-size: 18px;
+    }
+  }
